@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <h1>Dr.Muhammad Eyes Specialist</h1>
+    <div class="content">
+        <div class="pp">
+            <p>
+                Dr. [Dr.Muhammad] is a highly skilled and dedicated Eye Specialist committed to providing comprehensive eye care services. With expertise in diagnosing, treating, and managing a wide range of vision and eye health conditions, Dr. [Doctor Name] offers personalized care using advanced medical techniques and modern technology. From routine eye examinations and vision correction to the treatment of eye diseases and surgical procedures, patient comfort, safety, and long-term eye health remain the top priorities. Dedicated to excellence, Dr. [Dr.Muhammad] helps patients achieve and maintain clear, healthy vision for a better quality of life.
+            </p>
+        </div>
+    </div>
+    <br>
+<div class="request">
+<form action="https://formspree.io/f/xdabqyzy" method="post" enctype="multipart/form-data">
+
+    <h2 style="text-align: center; font-family:Georgia, 'Times New Roman', Times, serif;color: white;">Eye Specialist Consultation Form</h2>
+<br>
+    <p>
+        Please provide your eye condition details and upload any relevant
+        medical reports for review by our eye specialist. Our team will
+        contact you regarding consultation and treatment options.
+    </p>
+<br>
+    <label for="fullname">Full Name</label><br>
+    <input type="text" id="fullname" name="fullname" required>
+    <br><br>
+
+    <label for="phone">Contact Number</label><br>
+    <input type="tel" id="phone" name="phone" required>
+    <br><br>
+
+    <label for="email">Email Address</label><br>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <label for="age">Age</label><br>
+    <input type="number" id="age" name="age" min="1" max="120" required>
+    <br><br>
+
+    <label for="gender">Gender</label><br>
+    <select id="gender" name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select>
+    <br><br>
+
+    <label for="condition">Eye Condition / Symptoms</label><br>
+    <textarea id="condition" name="condition" rows="5" placeholder="Describe your eye condition or symptoms..." required></textarea>
+    <br><br>
+
+    <label for="duration">How Long Have You Experienced These Symptoms?</label><br>
+    <input type="text" id="duration" name="duration" placeholder="e.g. 2 weeks, 3 months">
+    <br><br>
+
+    <label for="treatment">Previous Eye Treatments (Optional)</label><br>
+    <textarea id="treatment" name="treatment" rows="4" placeholder="Mention any previous treatments or medications"></textarea>
+    <br><br>
+
+    <label for="report">Upload Medical Report or Prescription</label><br>
+    <input type="file" id="report" name="report">
+    <br><br>
+
+    <label for="appointment">Preferred Appointment Date</label><br>
+    <input type="date" id="appointment" name="appointment">
+    <br><br>
+
+    <button type="submit" style="background-color: brown; color: white;">Request Consultation</button>
+
+</form>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+    <h2 style="color: white; text-align: center;">Direct Whatsapp</h2>
+    <input type="text" id="name" placeholder="Full Name" required>
+    <br><br>
+
+    <textarea id="problem" placeholder="Eye Condition / Symptoms" required></textarea>
+    <br><br>
+
+    <button type="submit" style="color: white; background-color: brown;">Send on WhatsApp</button>
+
+</form>
+
+
+<script>
+function sendToWhatsApp() {
+    let name = document.getElementById("name").value;
+    let problem = document.getElementById("problem").value;
+
+    let message =
+        "Name: " + name + "%0A" +
+        "Eye Problem: " + problem;
+
+    window.open(
+        "https://wa.me/923301388934?text=" + message,
+        "_blank"
+    );
+}
+</script>
+
+<div class="table" style="text-align: center; color: white; margin: 20px; gap: 10px; background-color: black; padding: 20px; border-radius: 10px; @media (max-width: 600px) { width: 100%; }">
+    <h1>
+        Timing
+    </h1>
+    <table style="margin: 0 auto; border-collapse: collapse; width: 50%; color: white; background-color: black;">
+        <thead>
+            <tr>
+                <th style="border: 1px solid white; padding: 8px;">Day</th>
+                <th style="border: 1px solid white; padding: 8px;">Morning</th>
+                <th style="border: 1px solid white; padding: 8px;">Afternoon</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="border: 1px solid white; padding: 8px;">Sunday</td>
+                <td style="border: 1px solid white; padding: 8px;">1:00 <br> To <br> 5:00 pm</td>
+                <td style="border: 1px solid white; padding: 8px;">10:00 <br> To <br> 12:00 pm</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid white; padding: 8px;">Monday</td>
+                <td style="border: 1px solid white; padding: 8px;">3:00 <br> To <br> 8:00 pm</td>
+                <td style="border: 1px solid white; padding: 8px;">10:00 <br> To <br> 12:00 pm</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid white; padding: 8px;">Tuesday</td>
+                <td style="border: 1px solid white; padding: 8px;">3:00 <br> To <br> 8:00 pm</td>
+                <td style="border: 1px solid white; padding: 8px;">10:00 <br> To <br> 12:00 pm</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="contact" style="text-align: center; color: white; margin: 20px; ">
+    <a href="https://wa.me/923001234567" target="_blank" style="color: white; text-decoration: none;">
+    Chat on WhatsApp
+</a>
+<br>
+<br>
+<a href="https://wa.me/923001234567" target="_blank" style="color: white; text-decoration: none;">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+</a>
+<br>
+<br>
+<a href="tel:+923047431275" style="color: white; text-decoration: none;">
+    Call Now
+</a>
+</div>
+</div>
+<br>
+
+<footer style="text-align: center;font-size: medium; color: white;">
+    Dr.Muhammad Eyes Specialist
+</footer>
+    <script src="java.js"></script>
+
+</body>
+</html>
